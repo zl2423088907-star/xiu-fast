@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Icon-sampled theme: deep navy base, cyan accent. -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#11112B</item>
+        <item name="android:colorBackground">#11112B</item>
+        <item name="android:colorAccent">#00D7FE</item>
+        <item name="android:statusBarColor">#11112B</item>
+        <item name="android:navigationBarColor">#11112B</item>
+        <item name="android:textColorPrimary">#F4F7FF</item>
+        <item name="android:textColorSecondary">#9AA3C7</item>
+        <item name="android:dialogTheme">@style/AppDialogTheme</item>
+    </style>
+    <style name="AppDialogTheme" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">#1D1D4D</item>
+        <item name="android:colorBackground">#1D1D4D</item>
+        <item name="android:colorAccent">#00D7FE</item>
+        <item name="android:textColorPrimary">#F4F7FF</item>
+        <item name="android:textColorSecondary">#9AA3C7</item>
+    </style>
+</resources>

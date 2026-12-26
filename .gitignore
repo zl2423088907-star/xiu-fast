@@ -1,0 +1,22 @@
+# signing — never commit
+*.jks
+*.keystore
+keystore.properties
+
+# build output
+build/
+build-tmp/
+*.apk
+*.aab
+*.dex
+
+# binaries obtained/built separately (see README "Building")
+vendor/
+app/jniLibs/
+app/assets/*.srs
+app/res/mipmap-*/ic_launcher.png
+
+# local config / secrets
+.env
+*.local
+local.properties
