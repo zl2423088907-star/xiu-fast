@@ -57,9 +57,9 @@ Helper 为各官方开源二进制，从应用 native 库目录以子进程运�
 
 ## Windows 版（v1.6.20 起）
 
-到 [Releases](https://github.com/zl2423088907-star/xiu-fast/releases/tag/v1.6.20) 下载单个 `xiu-fast-windows-1.6.20.exe`，双击运行即可，不用解压、不用装运行库。首次运行自动把核心文件（sing-box / wintun / usque / 规则集）释放到 `%AppData%\xiu-fast\runtime\1.6.20\` 并做 SHA-256 校验，之后复用不重复释放；自动打开本地界面，带托盘图标。默认系统代理模式（无需管理员，断开自动恢复原代理设置）；TUN 模式需管理员 UAC 提权（wintun 随包）。核心为官方 sing-box 1.14.12 Windows 版，WARP 经 usque 助手。功能对齐 Android v1.6.20（入口互通导入、订阅流量、分组收藏、双核心并行测速+纯净度、多格式分享含二维码、扫一扫摄像头/图片、定时更新/测试）。冷门协议 mieru/juicity/trusttunnel/amneziawg/ssr/tor Windows 版暂不支持，界面会标注。
+到 [Releases](https://github.com/zl2423088907-star/xiu-fast/releases/tag/v1.6.20) 下载单个 `xiu-fast-windows-1.6.20.exe`，双击运行即可，不用解压、不用装运行库。首次运行自动把核心文件（sing-box / wintun / usque / 规则集）释放到 `%AppData%\xiu-fast\runtime\1.6.20\` 并做 SHA-256 校验，之后复用不重复释放；自动打开本地界面——界面 1:1 复刻安卓版（主页地球光圈、节点页、统计、设置、底部抽屉与全部动态效果），exe、任务栏、托盘图标与安卓版同款 X 图标（如 Windows 显示旧图标，刷新桌面或改文件名清图标缓存）。默认系统代理模式（无需管理员，断开自动恢复原代理设置）；TUN 模式需管理员 UAC 提权（wintun 随包）。核心为官方 sing-box 1.14.12 Windows 版，WARP 经 usque 助手。功能对齐 Android v1.6.20（入口互通导入、订阅流量、分组收藏、双核心并行测速+纯净度、多格式分享含二维码、扫一扫摄像头/图片、定时更新/测试）。冷门协议 mieru/juicity/trusttunnel/amneziawg/ssr/tor Windows 版暂不支持，界面会标注。
 
-**安全拦截处理（请先看）**：exe 未签名，SmartScreen 可能弹「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」。杀毒软件也可能因为改系统代理、TUN、首次释放核心文件而提示，选允许/信任。TUN 模式需要管理员 UAC，系统代理模式不需要。下载核对：`xiu-fast-windows-1.6.20.exe` 的 SHA-256 为 `a0fd90a56040b574753beb9d8c77f1c9aa5cc7a6d45eb53f64f56d397e4bfb31`。
+**安全拦截处理（请先看）**：exe 未签名，SmartScreen 可能弹「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」。杀毒软件也可能因为改系统代理、TUN、首次释放核心文件而提示，选允许/信任。TUN 模式需要管理员 UAC，系统代理模式不需要。下载核对：`xiu-fast-windows-1.6.20.exe` 的 SHA-256 为 `b4839cb67f43992bf768841cbeaba2dfc327472f9538f6afd6a31d48078c1f91`。
 
 ## 免责声明
 
