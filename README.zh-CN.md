@@ -53,7 +53,11 @@ Helper 为各官方开源二进制，从应用 native 库目录以子进程运�
 ## 已知限制
 
 - 仅 arm64-v8a，无 32 位 / x86 版。
-- 无 iOS / Windows 版。
+- 无 iOS 版。
+
+## Windows 版（v1.6.20 起）
+
+到 [Releases](https://github.com/zl2423088907-star/xiu-fast/releases/tag/v1.6.20) 下载 `xiu-fast-windows-1.6.20.zip`，全部解压到一个文件夹后运行 `xiu-fast.exe`（自动打开本地界面，带托盘图标）。默认系统代理模式（无需管理员，断开自动恢复原代理设置）；TUN 模式需管理员提权（wintun 随包）。核心为官方 sing-box 1.14.12 Windows 版，WARP 经 usque 助手。功能对齐 Android v1.6.20（入口互通导入、订阅流量、分组收藏、双核心并行测速+纯净度、多格式分享含二维码、扫一扫摄像头/图片、定时更新/测试）。冷门协议 mieru/juicity/trusttunnel/amneziawg/ssr/tor Windows 版暂不支持，界面会标注。程序未签名，SmartScreen 可能提示，点「更多信息 → 仍要运行」。
 
 ## 免责声明
 
