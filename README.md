@@ -68,7 +68,11 @@ export KEY_PASSWORD=...
 ## Known limitations
 
 - arm64-v8a only; no 32-bit or x86 build.
-- iOS / Windows versions do not exist.
+- No iOS version.
+
+## Windows version (since v1.6.20)
+
+Download `xiu-fast-windows-1.6.20.zip` from [Releases](https://github.com/zl2423088907-star/xiu-fast/releases/tag/v1.6.20), unzip everything to one folder and run `xiu-fast.exe` (local web UI opens automatically, tray icon included). System-proxy mode by default (no admin needed, original proxy settings restored on disconnect); TUN mode available with admin elevation (wintun bundled). Core: official sing-box 1.14.12 Windows build; WARP via usque helper. Feature parity with Android v1.6.20 (interoperable import, subscriptions with traffic, groups/favorites, dual-core parallel speed+purity testing, multi-format share incl. QR, QR scan via camera/image, scheduled update/test). Exotic protocols mieru/juicity/trusttunnel/amneziawg/ssr/tor are not supported on Windows yet and are labeled in the UI. Unsigned binary: SmartScreen may warn, choose "More info -> Run anyway".
 
 ## Disclaimer
 
